@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godan & Lewi Consultants — Tax | Audit | Accounting | Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/logo.png" />
+  <meta name="description" content="Professional tax, audit, accounting, and advisory services. Book an appointment online and receive instant email confirmation." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="GLC Logo" class="logo" />
+        <span>Godan & Lewi Consultants</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html" class="btn btn-sm">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container grid-2">
+<div class="hero-text">
+  <h1 id="typewriter-heading" class="typewriter"></h1>
+  <p id="typewriter-paragraph" class="typewriter"></p>
+  <div class="cta-row">
+    <a href="booking.html" class="btn btn-lg">Book a Consultation</a>
+    <a href="services.html" class="btn btn-outline">Explore Services</a>
+  </div>
+  <div class="trust">
+    <i class="fa-solid fa-shield-check"></i> Trusted by SMEs & Professionals across Kenya
+  </div>
+</div>
+
+<script>
+  const headingText = "Tax, Audit, Accounting & Advisory—done right.";
+  const paragraphText = "We help businesses stay compliant, unlock insights, and grow with confidence. Book a session in minutes and get started.";
+
+  const headingEl = document.getElementById("typewriter-heading");
+  const paragraphEl = document.getElementById("typewriter-paragraph");
+
+  function typeWriter(element, text, delay, callback) {
+    let words = text.split(" ");
+    let i = 0;
+    function typeWord() {
+      if (i < words.length) {
+        element.textContent += (i > 0 ? " " : "") + words[i];
+        i++;
+        setTimeout(typeWord, delay);
+      } else if (callback) {
+        callback();
+      }
+    }
+    typeWord();
+  }
+
+  // Start typing sequence
+  typeWriter(headingEl, headingText, 200, () => {
+    typeWriter(paragraphEl, paragraphText, 120);
+  });
+</script>
+      <div class="hero-card">
+        <div class="stat">
+          <span class="num">4</span>
+          <span class="label">Core Services</span>
+        </div>
+        <ul class="checklist">
+          <li><i class="fa-regular fa-circle-check"></i> Tax Compliance & Planning</li>
+          <li><i class="fa-regular fa-circle-check"></i> External & Internal Audit</li>
+          <li><i class="fa-regular fa-circle-check"></i> Full-Stack Accounting</li>
+          <li><i class="fa-regular fa-circle-check"></i> Business Advisory</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+ <section class="features">
+  <div class="container grid-4">
+    <div class="feature">
+      <img src="assets/img/tax.jfif" alt="Tax Services" class="feature-img" />
+      <i class="fa-solid fa-calculator"></i>
+      <h3>Tax</h3>
+      <p>PAYE, VAT, income tax, filings, and strategic tax planning.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/img/audit.jfif" alt="Audit Services" class="feature-img" />
+      <i class="fa-solid fa-magnifying-glass-chart"></i>
+      <h3>Audit</h3>
+      <p>Independent assurance, risk assessments, and controls testing.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/img/accounting.jfif" alt="Accounting Services" class="feature-img" />
+      <i class="fa-solid fa-coins"></i>
+      <h3>Accounting</h3>
+      <p>Bookkeeping, financial statements, payroll, and reconciliations.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/img/advisory.jfif" alt="Advisory Services" class="feature-img" />
+      <i class="fa-solid fa-chalkboard-user"></i>
+      <h3>Advisory</h3>
+      <p>Business strategy, cash flow, and systems optimization.</p>
+    </div>
+  </div>
+</section>
+  <section class="callout">
+    <div class="container">
+      <div class="callout-card">
+        <h2>Ready to get started?</h2>
+        <p>It takes less than 2 minutes to book.</p>
+        <a href="booking.html" class="btn btn-lg">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand inline">
+          <img src="assets/img/logo.svg" class="logo small" alt="GLC Logo" />
+          <strong>Godan & Lewi Consultants</strong>
+        </div>
+        <p>Tax • Audit • Accounting • Advisory</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="booking.html">Book a session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-regular fa-envelope"></i> info@godanlc.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Godan & Lewi Consultants. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

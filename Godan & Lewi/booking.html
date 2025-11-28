@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Session — Godan & Lewi Consultants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/logo.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="GLC Logo" class="logo" />
+        <span>Godan & Lewi Consultants</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html" class="active btn btn-sm">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1>Book a Session</h1>
+      <p>Fill in your details.</p>
+    </div>
+  </section>
+
+  <section class="container form-wrap">
+    <form class="form card" action="backend/book.php" method="POST" id="bookingForm" novalidate>
+      <div class="grid-2">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+254 712 345 678" required />
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Tax</option>
+            <option>Audit</option>
+            <option>Accounting</option>
+            <option>Advisory</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="field">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Tell us more about your needs..."></textarea>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-lg">Submit Booking</button>
+      </div>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand inline">
+          <img src="assets/img/logo.svg" class="logo small" alt="GLC Logo" />
+          <strong>Godan & Lewi Consultants</strong>
+        </div>
+        <p>Tax • Audit • Accounting • Advisory</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="booking.html">Book a session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-regular fa-envelope"></i> info@godanlc.com</li>
+          <li><i class="fa-brands fa-facebook-f"></i> <a href="https://facebook.com/godanlc" target="_blank">Godan & Lewi Consultants</a></li>
+          <li><i class="fa-solid fa-phone"></i> +254 710 445 481</li>
+          <li><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</li>
+        <ul>
+
+    </div>
+    <div class="copyright">© <span id="year"></span> Godan & Lewi Consultants. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
